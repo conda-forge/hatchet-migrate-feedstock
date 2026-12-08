@@ -1,5 +1,5 @@
 context:
-  version: "0.121.5"
+  version: "0.123.5"
 
 package:
   name: hatchet-migrate
@@ -7,7 +7,7 @@ package:
 
 source:
   - url: https://github.com/hatchet-dev/hatchet/archive/refs/tags/v${{ version }}.tar.gz
-    sha256: 2166fcddaeb6880bee42868b33d7d98aab6c91776f6b1744b0a980a22a088d49
+    sha256: 81d03b06ad40a939fe4b1e3c06e4506ff4d51ac78fd42d5d6ce87a0e985dad8e
     target_directory: src
   - url: https://raw.githubusercontent.com/mattn/go-localereader/6bae6c923850ab5e0da9f36f69811ffe17064228/LICENSE
     sha256: dceede03550621e65ec7b79fcba87cf6dbb9d31132a8ae71a8fe8ceec0af7da3
